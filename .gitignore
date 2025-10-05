@@ -28,9 +28,8 @@ dist/
 build/
 *.egg-info/
 
-# Demo files (large video files)
-demo/
-*.mp4
+# Large video files (except MP4 which is tracked by Git LFS)
+# demo/  # Commented out to allow demo folder with LFS-tracked MP4 files
 *.avi
 *.mov
 *.mkv
