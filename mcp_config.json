@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "task-manager": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {}
+    }
+  }
+}
